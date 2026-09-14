@@ -1,0 +1,27 @@
+# virtual envs
+.venv/
+venv/
+env/
+myenv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# notebooks (optional)
+notebooks/
+*.ipynb
+
+# git / IDE
+.git/
+.gitignore
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# archives/logs
+*.zip
+*.tar
+*.log
